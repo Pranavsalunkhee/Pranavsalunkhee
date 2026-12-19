@@ -11,7 +11,7 @@
 
 <br/><br/>
 
-<img src="./assets/chromastone.png" width="46%" alt="Chromastone-inspired crystal alien artwork" />
+<img src="./assets/alien-x-cosmic-starfield.png" width="46%" alt="Alien X cosmic starfield artwork" />
 <img src="./assets/alien-device.svg" width="46%" alt="Animated alien transformation watch" />
 
 <img src="./assets/energy-divider.svg" width="100%" alt="" />
