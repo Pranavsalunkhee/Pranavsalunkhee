@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="280" viewBox="0 0 1100 280" role="img" aria-label="Pranav Salunkhe, Full Stack Developer">
+ <defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080b13"/><stop offset=".56" stop-color="#180c2c"/><stop offset="1" stop-color="#071711"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#b3ff27"/><stop offset=".5" stop-color="#bc58ff"/><stop offset="1" stop-color="#72ff6e"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#acbbff" stroke-opacity=".055"/></pattern>
+  <radialGradient id="aura"><stop stop-color="#8b37dd" stop-opacity=".35"/><stop offset="1" stop-color="#8b37dd" stop-opacity="0"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect width="1100" height="280" rx="20" fill="url(#bg)"/><rect width="1100" height="280" rx="20" fill="url(#grid)"/>
+ <ellipse cx="550" cy="145" rx="490" ry="190" fill="url(#aura)"/>
+ <path d="M28 10H1072L1090 28V252L1072 270H28L10 252V28Z" fill="none" stroke="url(#edge)" stroke-width="2"/>
+ <path d="M12 73V28L28 12H210M888 268H1072L1088 252V209" stroke="#a7ff36" stroke-width="4" fill="none" filter="url(#glow)"/>
+ <g fill="none" stroke="#b66aff" stroke-opacity=".27">
+  <path d="M0 84H124L159 49H244M0 203H145L176 234H260M1100 79H980L942 41H857M1100 205H968L934 239H837"/>
+  <path d="M0 105H80L107 132H151M1100 179H1016L987 152H948"/>
+ </g>
+ <g fill="#a0ff2e"><circle cx="159" cy="49" r="3"/><circle cx="176" cy="234" r="3"/><circle cx="942" cy="41" r="3"/><circle cx="934" cy="239" r="3"/></g>
+ <g transform="translate(550 52)">
+   <circle r="13" fill="none" stroke="#9cff28" stroke-width="2"/><path d="M-8-8L8-8L2 0L8 8H-8L-2 0Z" fill="#9cff28" filter="url(#glow)"/>
+   <circle r="19" fill="none" stroke="#b3ff45" stroke-width="1" opacity=".4"><animate attributeName="r" values="18;25;18" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".55;.12;.55" dur="2.6s" repeatCount="indefinite"/></circle>
+ </g>
+ <text x="550" y="91" text-anchor="middle" font-size="13" font-weight="600" letter-spacing="6" font-family="monospace" fill="#bcff83">DEVELOPER DATABASE / ONLINE</text>
+ <text x="550" y="149" text-anchor="middle" font-size="58" font-weight="800" font-family="Arial, sans-serif" letter-spacing="1.5" fill="#f5f1ff">PRANAV SALUNKHE</text>
+ <text x="550" y="182" text-anchor="middle" font-size="19" font-family="monospace" letter-spacing="4" fill="#cb85ff">FULL STACK DEVELOPER</text>
+ <path d="M335 213H765" fill="none" stroke="#3a294e" stroke-width="2"/>
+ <path d="M335 213H465" stroke="url(#edge)" stroke-width="3" stroke-linecap="round" filter="url(#glow)"><animateTransform attributeName="transform" type="translate" values="0 0;300 0;0 0" dur="5s" repeatCount="indefinite"/></path>
+ <text x="550" y="245" text-anchor="middle" font-size="12" font-family="monospace" letter-spacing="2" fill="#b3c8be">CODE. CREATE. EVOLVE.</text>
+</svg>

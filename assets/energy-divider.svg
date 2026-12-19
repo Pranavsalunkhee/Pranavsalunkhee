@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="28" viewBox="0 0 1000 28">
+<defs><linearGradient id="g"><stop stop-color="#a8ff2a" stop-opacity="0"/><stop offset=".25" stop-color="#a8ff2a"/><stop offset=".5" stop-color="#cb69ff"/><stop offset=".75" stop-color="#a8ff2a"/><stop offset="1" stop-color="#a8ff2a" stop-opacity="0"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path d="M0 14H440L455 5H480M520 5H545L560 14H1000" stroke="url(#g)" stroke-width="2" fill="none"/>
+<path d="M0 14H440L455 23H480M520 23H545L560 14H1000" stroke="url(#g)" stroke-width="1" fill="none" opacity=".45"/>
+<path d="M500 2L515 14L500 26L485 14Z" fill="#141320" stroke="#bf75ff" stroke-width="2"/><path d="M500 7L509 14L500 21L491 14Z" fill="#aaff32" filter="url(#glow)"><animate attributeName="opacity" values="1;.35;1" dur="2.6s" repeatCount="indefinite"/></path>
+<circle cx="35" cy="14" r="3" fill="#b4ff37" filter="url(#glow)"><animate attributeName="cx" values="35;438;35" dur="4s" repeatCount="indefinite"/></circle><circle cx="965" cy="14" r="3" fill="#b4ff37" filter="url(#glow)"><animate attributeName="cx" values="965;562;965" dur="4s" repeatCount="indefinite"/></circle>
+</svg>

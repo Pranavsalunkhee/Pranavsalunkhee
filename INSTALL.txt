@@ -1,0 +1,9 @@
+INSTALLATION
+
+1. Extract this ZIP.
+2. Copy README.md and the assets folder into the root of your Portfolio-website repository. If an assets folder already exists, merge these named files; do not delete your existing assets.
+3. Commit and push those files.
+
+For your GitHub profile (github.com/Pranavsalunkhee), you can also place this README and assets into a public repository named Pranavsalunkhee. The Run Locally section refers to the portfolio project.
+
+The custom SVGs use native SVG animation (no JavaScript). If your viewer disables animation, the static visuals still appear. Typing text and technology badges are supplied by external services and depend on their availability.
