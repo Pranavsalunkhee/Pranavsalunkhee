@@ -40,7 +40,7 @@ const developer = {
 
 **FRONTEND**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Tailwind, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,bootstrap&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Tailwind, HTML, CSS, Bootstrap" />
 
 **BACKEND**
 
@@ -48,7 +48,7 @@ const developer = {
 
 **DATABASES & DEVELOPER TOOLS**
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,git,github,vscode&theme=dark" alt="MongoDB, PostgreSQL, Supabase, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,git,github,vscode,docker,postman,mysql&theme=dark" alt="MongoDB, PostgreSQL, Supabase, Git, GitHub, VS Code, Docker, Postman, MySQL" />
 
 **CREATIVE WEB**
 
@@ -66,6 +66,8 @@ React Three Fiber · Motion · REST APIs · SEO
 | :--- | :--- |
 | **Vistaar AI** | AI-powered manufacturing intelligence platform for production data, machine performance, downtime and operational insights. |
 | **NexGen Farm** | E-commerce platform for agricultural products, fertilizers and equipment. |
+| **DMS** | Digital management system for streamlined document workflows. |
+| **DME** | Data management engine for centralized data storage and analytics. |
 | **Portfolio Website** | A Next.js portfolio with interactive 3D elements, cinematic animations and project showcases. |
 
 <div align="center">
