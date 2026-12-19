@@ -3,7 +3,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Pranav Salunkhe — Full Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2700&pause=1000&color=BE76FF&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;React+%7C+Next.js+%7C+Node.js+%7C+Django;Building+Interactive+3D+Experiences;It's+Hero+Time!" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2700&pause=1000&color=BE76FF&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;React+%7C+Next.js+%7C+Node.js+%7C+Django;Building+Interactive+3D+Experiences;It%27s+Hero+Time!" alt="Animated introduction" />
 
 <a href="https://pranavsalunkhe-portfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-ABFF38?style=for-the-badge&logo=netlify&logoColor=101710" alt="View live portfolio"/></a>
 <a href="https://github.com/Pranavsalunkhee"><img src="https://img.shields.io/badge/GITHUB-18141F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -70,9 +70,9 @@ React Three Fiber · Motion · REST APIs · SEO
 
 <div align="center">
 
-<a href="https://pranavsalunkhe-portfolio.netlify.app/"><img src="https://img.shields.io/badge/EXPLORE_THE_LIVE_PORTFOLIO-ABFF38?style=for-the-badge&logo=netlify&logoColor=101710" alt="Explore live portfolio"/></a>
+<a href="https://pranavsalunkhe-portfolio.netlify.app/" ><img src="https://img.shields.io/badge/EXPLORE_THE_LIVE_PORTFOLIO-ABFF38?style=for-the-badge&logo=netlify&logoColor=white" alt="Explore live portfolio"/></a>
 
-<img src="./assets/energy-divider.svg" width="100%" alt=""/>
+<img src="./assets/energy-divider.svg" width="100%" alt="" />
 
 </div>
 
@@ -82,6 +82,30 @@ React Three Fiber · Motion · REST APIs · SEO
 - Responsive desktop, tablet and mobile layout
 - Professional experience, skills and case studies
 - SEO-friendly structure and contact section
+
+## 🧬 Contribution Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Pranavsalunkhee&theme=dark&ring=ABFF38&fire=ABFF38&currStreakLabel=BE76FF" width="90%"/>
+
+<h3>🐍 Contribution Snake</h3>
+
+<img src="./assets/contribution-snake.svg" width="100%"/>
+
+<h3>🌌 3D Contribution City</h3>
+
+<img src="./profile-3d-contrib/profile-night-green.svg" width="100%"/>
+
+</div>
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Pranavsalunkhee&show_icons=true&include_all_commits=true&count_private=true&show_owner=true&hide_border=false&bg_color=080B13&title_color=ABFF38&text_color=FFFFFF&icon_color=BE76FF&accent_color=ABFF38)
+
+</div>
 
 ## 💻 Run locally
 
@@ -96,13 +120,13 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 <div align="center">
 
-<img src="./assets/energy-divider.svg" width="100%" alt=""/>
+<img src="./assets/energy-divider.svg" width="100%" alt="" />
 
 ## 📡 Connect with me
 
-<a href="https://pranavsalunkhe-portfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-8D39EE?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/Pranavsalunkhee"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/pranav-salunkhe-93b04a282/"><img src="https://img.shields.io/badge/LINKEDIN-76D933?style=for-the-badge&logo=linkedin&logoColor=101710" alt="LinkedIn"/></a>
+<a href="https://pranavsalunkhe-portfolio.netlify.app/" ><img src="https://img.shields.io/badge/PORTFOLIO-8D39EE?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/Pranavsalunkhee" ><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/pranav-salunkhe-93b04a282/" ><img src="https://img.shields.io/badge/LINKEDIN-76D933?style=for-the-badge&logo=linkedin&logoColor=101710" alt="LinkedIn"/></a>
 
 <br/><br/>
 
@@ -110,6 +134,6 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 **Built with 💜 by Pranav Salunkhe**
 
-<img src="./assets/energy-divider.svg" width="100%" alt=""/>
+<img src="./assets/energy-divider.svg" width="100%" alt="" />
 
 </div>
