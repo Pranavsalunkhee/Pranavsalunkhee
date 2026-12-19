@@ -1,16 +1,115 @@
-## Hi there 👋
+<!-- Fan-inspired visual theme | portfolio repository -->
+<div align="center">
 
-<!--
-**Pranavsalunkhee/Pranavsalunkhee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/hero.svg" width="100%" alt="Pranav Salunkhe — Full Stack Developer" />
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2700&pause=1000&color=BE76FF&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;React+%7C+Next.js+%7C+Node.js+%7C+Django;Building+Interactive+3D+Experiences;It's+Hero+Time!" alt="Animated introduction" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://pranavsalunkhe-portfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-ABFF38?style=for-the-badge&logo=netlify&logoColor=101710" alt="View live portfolio"/></a>
+<a href="https://github.com/Pranavsalunkhee"><img src="https://img.shields.io/badge/GITHUB-18141F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/pranav-salunkhe-93b04a282/"><img src="https://img.shields.io/badge/LINKEDIN-842DE1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<br/><br/>
+
+<img src="./assets/chromastone.png" width="46%" alt="Chromastone-inspired crystal alien artwork" />
+<img src="./assets/alien-device.svg" width="46%" alt="Animated alien transformation watch" />
+
+<img src="./assets/energy-divider.svg" width="100%" alt="" />
+
+</div>
+
+## 💎 About me
+
+I'm **Pranav Salunkhe**, a Full Stack Developer from India. I build responsive web applications, reliable backends, interactive interfaces and AI-powered solutions. I enjoy connecting creative frontend experiences with practical software architecture.
+
+```typescript
+const developer = {
+  name: "Pranav Salunkhe",
+  role: "Full Stack Developer",
+  location: "India",
+  focus: ["MERN Stack", "Next.js", "Django", "AI Applications"],
+  mission: "Build practical software with immersive experiences"
+};
+```
+
+<div align="center"><img src="./assets/energy-divider.svg" width="100%" alt="" /></div>
+
+## ⚡ Technology arsenal
+
+<div align="center">
+
+**FRONTEND**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Tailwind, HTML, CSS" />
+
+**BACKEND**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,py,django&theme=dark" alt="Node.js, Express, Python, Django" />
+
+**DATABASES & DEVELOPER TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,git,github,vscode&theme=dark" alt="MongoDB, PostgreSQL, Supabase, Git, GitHub, VS Code" />
+
+**CREATIVE WEB**
+
+<img src="https://skillicons.dev/icons?i=threejs,figma&theme=dark" alt="Three.js and Figma" />
+
+React Three Fiber · Motion · REST APIs · SEO
+
+<img src="./assets/energy-divider.svg" width="100%" alt="" />
+
+</div>
+
+## 🚀 Featured projects
+
+| Project | Description |
+| :--- | :--- |
+| **Vistaar AI** | AI-powered manufacturing intelligence platform for production data, machine performance, downtime and operational insights. |
+| **NexGen Farm** | E-commerce platform for agricultural products, fertilizers and equipment. |
+| **Portfolio Website** | A Next.js portfolio with interactive 3D elements, cinematic animations and project showcases. |
+
+<div align="center">
+
+<a href="https://pranavsalunkhe-portfolio.netlify.app/"><img src="https://img.shields.io/badge/EXPLORE_THE_LIVE_PORTFOLIO-ABFF38?style=for-the-badge&logo=netlify&logoColor=101710" alt="Explore live portfolio"/></a>
+
+<img src="./assets/energy-divider.svg" width="100%" alt=""/>
+
+</div>
+
+## 🛸 Portfolio features
+
+- Cinematic transitions and interactive 3D elements
+- Responsive desktop, tablet and mobile layout
+- Professional experience, skills and case studies
+- SEO-friendly structure and contact section
+
+## 💻 Run locally
+
+```bash
+git clone https://github.com/Pranavsalunkhee/Portfolio-website.git
+cd Portfolio-website
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+<div align="center">
+
+<img src="./assets/energy-divider.svg" width="100%" alt=""/>
+
+## 📡 Connect with me
+
+<a href="https://pranavsalunkhe-portfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-8D39EE?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/Pranavsalunkhee"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/pranav-salunkhe-93b04a282/"><img src="https://img.shields.io/badge/LINKEDIN-76D933?style=for-the-badge&logo=linkedin&logoColor=101710" alt="LinkedIn"/></a>
+
+<br/><br/>
+
+<img src="./assets/ben10.png" width="230" alt="Ben 10 fan-inspired artwork" />
+
+**Built with 💜 by Pranav Salunkhe**
+
+<img src="./assets/energy-divider.svg" width="100%" alt=""/>
+
+</div>
